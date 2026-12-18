@@ -1,0 +1,38 @@
+{
+  "name": "aicertexams-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Anthropic Claude Certification (CCAR-F, CCDV-F, CCAR-P) exam blueprints, domain weights, and practice resources from aicertexams.com",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "aicertexams-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "anthropic",
+    "certification",
+    "ccar-f",
+    "ccdv-f",
+    "ccar-p",
+    "aicertexams"
+  ],
+  "author": "AI Cert Exams (https://aicertexams.com)",
+  "license": "MIT",
+  "homepage": "https://aicertexams.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jackgaven-ai/aicertexams-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  }
+}
