@@ -1,5 +1,7 @@
 # aicertexams-mcp
 
+[![jackgaven-ai/aicertexams-mcp MCP server](https://glama.ai/mcp/servers/jackgaven-ai/aicertexams-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jackgaven-ai/aicertexams-mcp)
+
 A lightweight [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Anthropic Claude Certification** preparation (`CCAR-F`, `CCDV-F`, and `CCAR-P`), powered by [AI Cert Exams](https://aicertexams.com).
 
 ## Features
@@ -39,6 +41,13 @@ npm start
 | `list_claude_certifications` | List all supported Claude certification tracks | None |
 | `get_exam_blueprint` | Get exam domains and study tips for a track | `code`: `CCAR-F` \| `CCDV-F` \| `CCAR-P` |
 | `get_practice_resources` | Get preparation checklists and practice exam links | `code` (optional): `CCAR-F` \| `CCDV-F` \| `CCAR-P` |
+
+## Glama Listing
+
+You can also view this server on [Glama](https://glama.ai/mcp/servers/jackgaven-ai/aicertexams-mcp) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
